@@ -36,6 +36,7 @@ The global embedded finance and embedded payments market is estimated to reach o
 | **[Moov](https://moov.io/)** | Banking-as-a-Service and embedded finance platform for accounts, cards, and money movement. | Pay-as-you-go. | No free tier (no monthly fees or minimums) | $200M Valuation |
 | **[Finix](https://finix.com/)** | Banking-as-a-Service and embedded finance platform for accounts, cards, and money movement. | Pay-as-you-go or custom enterprise pricing for platforms. | No free tier | $200M Valuation |
 | **[Weavr](https://www.weavr.io/)** | Banking-as-a-Service and embedded finance platform for accounts, cards, and money movement. | Pay-as-you-go or custom pricing depending on scale. | No free tier | $100M Valuation |
+| **[IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent)** | Prepaid spend-only embedded card issuing, 150+ country travel eSIMs, 20,000+ gift cards, and KYT API/MCP with Ed25519 request signing and zero crypto-withdrawal endpoints. | $0/month base; prepaid pay-as-you-go | Free keyless docs MCP (`https://imbawallet.com/mcp/docs`) and OpenAPI 3.0.3 | Private (Asha Wallet LLC) |
 
 ## 🔓 Open-Source Software 🌍
 
